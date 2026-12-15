@@ -6,7 +6,7 @@ I build practical full-stack web applications with Angular, ASP.NET Core, and Po
 
 **Real-time chat app** — a single-room chat MVP with live messaging through SignalR and message history persisted with EF Core and PostgreSQL.
 
-The project repository will be linked here once it is published.
+Repository: [project_new_app](https://github.com/anagha28suresh-bot/project_new_app).
 
 ## Technologies
 
