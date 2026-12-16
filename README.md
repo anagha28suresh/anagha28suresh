@@ -4,7 +4,7 @@ I build practical full-stack web applications with Angular, ASP.NET Core, and Po
 
 ## Current project
 
-**Real-time chat app** — a single-room chat MVP with live messaging through SignalR and message history persisted with EF Core and PostgreSQL.
+**Real-time chat app** — a single-room chat MVP with live SignalR messaging, typing indicators, quick emoji shortcuts, and PostgreSQL-persisted message history.
 
 Repository: [project_new_app](https://github.com/anagha28suresh-bot/project_new_app).
 
