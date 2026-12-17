@@ -2,9 +2,17 @@
 
 I build practical full-stack web applications with Angular, ASP.NET Core, and PostgreSQL.
 
-## Current project
+## Featured projects
 
-**Real-time chat app** — a single-room chat MVP with live SignalR messaging, typing indicators, quick emoji shortcuts, and PostgreSQL-persisted message history.
+### VoiceCast Studio
+
+A voice-first podcast creation studio: turn a spoken idea into related topic angles and an editable podcast script, preview it with a browser voice, add a local soundtrack, and save episode drafts.
+
+Repository: [voicecast-studio](https://github.com/anagha28suresh-bot/voicecast-studio).
+
+### The Good Talk Club
+
+A chat app built around daily discussion topics, with live SignalR messaging and PostgreSQL-backed conversations.
 
 Repository: [project_new_app](https://github.com/anagha28suresh-bot/project_new_app).
 
