@@ -12,7 +12,7 @@ Repository: [voicecast-studio](https://github.com/anagha28suresh-bot/voicecast-s
 
 ### The Good Talk Club
 
-A chat app built around daily discussion topics, with live SignalR messaging and PostgreSQL-backed conversations.
+A real-time single-room chat built with Angular, ASP.NET Core, SignalR, and PostgreSQL, with typing indicators and emoji shortcuts.
 
 Repository: [project_new_app](https://github.com/anagha28suresh-bot/project_new_app).
 
