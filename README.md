@@ -8,13 +8,13 @@ I build practical full-stack web applications with Angular, ASP.NET Core, and Po
 
 A voice-first podcast creation studio: turn a spoken idea into related topic angles and an editable podcast script, preview it with a browser voice, add a local soundtrack, and save episode drafts.
 
-Repository: [voicecast-studio](https://github.com/anagha28suresh-bot/voicecast-studio).
+Repository: [voicecast-studio](https://github.com/anagha28suresh/voicecast-studio).
 
 ### The Good Talk Club
 
 A real-time single-room chat built with Angular, ASP.NET Core, SignalR, and PostgreSQL, with typing indicators and emoji shortcuts.
 
-Repository: [project_new_app](https://github.com/anagha28suresh-bot/project_new_app).
+Repository: [project_new_app](https://github.com/anagha28suresh/project_new_app).
 
 ## Technologies
 
